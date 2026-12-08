@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95a94986624cab84eac0da63d8f6b28c, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: 
+  runDuration: 180
+  arenaHalfSize: {x: 14, y: 9}
+  playerHealth: 100
+  playerSpeed: 5
+  invulnerabilityTime: 0.5
+  pickupRadius: 2
+  bulletDamage: 10
+  fireInterval: 0.6
+  bulletSpeed: 11
+  bulletLifetime: 2
+  spreadCount: 3
+  spreadAngle: 15
+  ringCount: 10
+  spawnInterval: 1.2
+  minSpawnInterval: 0.25
+  spawnDistance: 11
+  maxEnemies: 150
+  shooterUnlockTime: 30
+  dasherUnlockTime: 75
+  firstLevelExperience: 5
+  experiencePerLevel: 4
